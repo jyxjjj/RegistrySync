@@ -18,7 +18,7 @@ class Sync extends BaseCommand
         'docker.io library/alpine latest [VERSION]',
         'docker.io library/fedora latest 45',
         'docker.io library/mariadb lts [VERSION]',
-        'docker.io library/redis latest [VERSION]',
+        // 'docker.io library/redis latest [VERSION]',
         'docker.io library/postgres latest [VERSION]',
         'docker.io dpage/pgadmin4 latest [VERSION]',
         'docker.io openlistteam/openlist beta',
