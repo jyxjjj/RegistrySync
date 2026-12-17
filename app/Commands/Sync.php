@@ -18,6 +18,8 @@ class Sync extends BaseCommand
         'docker.io library/alpine latest [VERSION]',
         'docker.io library/fedora latest 45',
         'docker.io library/mariadb lts [VERSION]',
+        // Redis reported that an attacker used a stolen access key to read stored credentials
+        // https://redis.io/blog/security-incident-redis-development-systems-122026/
         // 'docker.io library/redis latest [VERSION]',
         'docker.io library/postgres latest [VERSION]',
         'docker.io dpage/pgadmin4 latest [VERSION]',
